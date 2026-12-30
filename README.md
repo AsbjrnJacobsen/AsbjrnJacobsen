@@ -1,24 +1,24 @@
 # Asbjørn Jacobsen
 
-Software Developer focused on backend systems, AI/LLM integration and secure software development.
+Software developer in Denmark. I build small AI and automation tools in Python, and I have a background in C#/.NET from my studies.
 
-## Featured Projects
+I am looking for a job in applied AI and automation.
 
-### AI Code Review PoC
-Private bachelor/company project. Self-hosted AI code review system using Python, FastAPI and local LLMs via Ollama. Focused on deterministic output, benchmarking, validation, telemetry and data sovereignty.
+## Projects
 
-### CryptoChat
-C#/.NET secure chat application focused on authentication, encrypted communication and secure backend structure.
+| Project | What it does |
+|---|---|
+| [video-knowledge-rag](https://github.com/AsbjrnJacobsen/video-knowledge-rag) | Turns long how-to videos into notes you can search and ask questions about, with sources. Runs on local models. Includes a fixed question set for scoring the answers. |
+| [auction-scanner](https://github.com/AsbjrnJacobsen/auction-scanner) | Finds items on auction sites and estimates their value. Most of the work went into keeping the cost of the language model down. |
+| [spot-price-vs-consumption](https://github.com/AsbjrnJacobsen/spot-price-vs-consumption) | Matches hourly power use with Danish spot prices and compares contracts. |
+| [trial-balance-dashboard](https://github.com/AsbjrnJacobsen/trial-balance-dashboard) | Turns a Danish trial balance into a page a business owner can read. |
 
-### Odoo Portfolio / GitHub Integration
-Odoo-based portfolio module using Python, backend controllers and GitHub API integration.
+The demos use invented data, so you can try them without keys or accounts. Each README says how the project was tested and what is still uncertain.
 
-### Blood Pressure Tracker
-C#/.NET backend project with API controllers, repository pattern, Entity Framework and database integration.
+**Not public:** my bachelor project, a self-hosted AI code review system in Python and FastAPI that uses local language models.
 
-### Hotel Booking / Software Quality
-Testing-focused project using black-box and white-box techniques, equivalence classes, boundary values, path testing and cyclomatic complexity.
+## How I work
 
-## Technical Focus
+AI coding agents write most of my code. I set the requirements, choose between solutions, test and approve.
 
-C# / .NET · Python · FastAPI · REST APIs · SQL · Docker · Git · Security · Testing · AI/LLM integration · Odoo
+Older repositories here are course work from my studies, mostly C#.
